@@ -2,8 +2,6 @@
 
 The app bundles dependencies which contain the following licenses:
 
-## @firebase/analytics - 0.10.26 (Apache-2.0)
-
 ## @firebase/app - 0.16.7 (Apache-2.0)
 
 ## @firebase/auth - 1.13.11 (Apache-2.0)
@@ -11,8 +9,6 @@ The app bundles dependencies which contain the following licenses:
 ## @firebase/component - 0.7.5 (Apache-2.0)
 
 ## @firebase/database - 1.1.6 (Apache-2.0)
-
-## @firebase/installations - 0.6.24 (Apache-2.0)
 
 ## @firebase/logger - 0.5.2 (Apache-2.0)
 
